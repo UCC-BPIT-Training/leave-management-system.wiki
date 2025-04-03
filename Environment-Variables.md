@@ -28,7 +28,7 @@ PORT=3000
 VITE_BACKEND_URL=http://localhost:3000
 ```
 
-## ❌ DO NOT COMMIT `.env`
+## DO NOT COMMIT `.env`
 
 The `.env` files are excluded from version control using `.gitignore`
 
