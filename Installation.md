@@ -8,11 +8,11 @@ npm install
 
 > This will install all dependencies for both `ui` (frontend) and `api` (backend) workspaces defined in the Turborepo monorepo.
 
-## 📦  Adding New Packages (UI or API Only)
+## 📦  Adding New Packages
 
 If you want to add a package **only to the UI or API**, use the `-w` flag to target the correct workspace:
 
-### 👉 Add a package to the UI (Frontend):
+### 👉 Add a package to the UI:
 
 ```bash
 npm install -w ui <package-name>
@@ -24,7 +24,7 @@ npm install -w ui <package-name>
 npm install -w ui ky
 ```
 
-### 👉 Add a package to the API (Backend):
+### 👉 Add a package to the API:
 
 ```bash
 npm install -w api <package-name>
