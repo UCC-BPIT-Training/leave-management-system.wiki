@@ -4,7 +4,7 @@ Environment variables allow you to configure secrets or app-specific values **wi
 
 To create your `.env` file from the example template, run:
 
-``bash
+```bash
 npm run env
 ```
 
